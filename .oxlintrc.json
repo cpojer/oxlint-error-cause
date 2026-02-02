@@ -1,0 +1,10 @@
+{
+  "$schema": "./node_modules/oxlint/configuration_schema.json",
+  "plugins": null,
+  "categories": {
+    "suspicious": "error"
+  },
+  "rules": {},
+  "globals": {},
+  "ignorePatterns": ["node_modules/"]
+}
