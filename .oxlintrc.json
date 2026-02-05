@@ -4,7 +4,18 @@
   "categories": {
     "suspicious": "error"
   },
-  "rules": {},
-  "globals": {},
+  "rules": {
+    "no-console": "error",
+  },
+  "overrides": [
+    {
+      "files": [
+        "./index.js",
+      ],
+      "rules": {
+        "no-console": "off"
+      }
+    },
+  ],
   "ignorePatterns": ["node_modules/"]
 }
